@@ -1,0 +1,154 @@
+*{
+  margin: 0px;
+  box-sizing: border-box;
+}
+:root{
+/* padding and margin */
+  --paddingUnited : 20px;
+  --marginUnited : 20px;
+  
+  --backgroundColor: #ffbf78;
+
+  --paddingIndiviual : 5px;
+  --marginIndiviual : 5px;
+
+   
+/* primero */
+   --primeroFontColor: #7b4019 ;
+
+/* secundo input */
+   --inputPadding: 10px 30%;
+   --inputWidth:400px;
+   --inputBgColor : #f5f5dc;
+  /* add button */
+   --addButtonPadding: 10px ;
+   /* --addButtonWidth: ; */
+   --addButtonBgColor : #f4f4b9;
+
+
+}
+body{
+  background-color: var(--backgroundColor);
+}
+
+#main-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: var(--paddingUnited);
+  margin: var(--marginUnited);
+}
+
+                                    /* primero */
+.primero{
+  padding: var(--paddingIndiviual);
+  margin: var(--marginIndiviual);
+
+  
+}
+
+.primero h1{
+  font-size: 46px;
+  color: var(--primeroFontColor);
+
+}
+
+                                /* secundo */
+.secundo{
+  padding: var(--paddingIndiviual);
+  margin: var(--marginIndiviual);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  
+  
+}
+.secundo input{
+  background-color: var(--inputBgColor);
+  padding: var(--inputPadding);
+  width: var(--inputWidth);
+  border-radius: 9px;
+  text-align: center;
+  border: 1px solid #b4b4b4;
+}
+#addBtn{
+  width:var(--addButtonWidth) ;
+  padding: var(--addButtonPadding);
+  background-color: var(--addButtonBgColor);
+
+  border-radius: 9px;
+  text-align: center;
+  border: 1px solid #b4b4b4;
+}
+  #addBtn:hover{
+
+  background-color: #f1f16d;
+  /* transition-delay: .2s; */
+  transform: scale(1.1);
+  transition: .7s ease-in;
+}
+
+                                /* for btn only */
+.forBtnOnly{
+
+}
+
+
+                                /* terciro */
+
+.terciro{
+  padding: var(--paddingUnited);
+  margin: var(--marginUnited);
+}
+
+
+
+.terciro ul{
+  text-align: center;
+  width: 300px;
+  /* background-color: #f4f4b9; */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.terciro li{
+  margin-top: 2px;
+  padding:2px;
+  background-color: rgb(255, 229, 177);
+  border-radius: 12px;
+  border: 1px solid #b4b4b4;
+
+}
+
+            /* delete btn   */
+
+.deleteBtn{
+  border: 1px solid ;
+  background-color: red;
+  color: white;
+  border-radius: 14px;
+}
+.deleteBtn:hover{
+  background-color: rgb(247, 95, 95);
+  transform: scale(.9);
+  transition: .3s ease-in-out;
+
+}
+            /* edit btn   */
+
+.editBtn{
+  border: 1px solid ;
+  background-color: #5050af;
+  color: white;
+  border-radius: 14px;
+}
+.editBtn:hover{
+  background-color: #6d6dbd;
+  transform: scale(.9);
+  transition: .3s ease-in-out;
+
+}
+
+
